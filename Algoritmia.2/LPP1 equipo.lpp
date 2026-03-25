@@ -1,0 +1,30 @@
+entero suma, numero
+
+Inicio
+    // 1. Inicializar la variable suma en 0. 
+    suma <- 0
+    
+    // 2. Solicitar al usuario que ingrese un número. 
+    Escriba "Ingrese un numero (Digite 0 para ver el total): "
+    
+    // 3. Lea el valor ingresado y almacenarlo en la variable numero. 
+    Lea numero
+    
+    // 4. Mientras el valor de numero sea diferente de 0, haga: 
+    Mientras numero <> 0 Haga
+        // Sumar el valor de numero a la variable suma. 
+        suma <- suma + numero
+        
+        // Solicitar nuevamente un número al usuario. 
+        Escriba "Ingrese el siguiente numero: "
+        
+        // Lea el nuevo valor y almacenarlo en numero. 
+        Lea numero
+    Fin Mientras
+    
+    // 5. Mostrar el valor total acumulado en suma. 
+    Escriba "El valor total acumulado en la suma es: ", suma
+    
+    Llamar Nueva_Linea
+    Escriba "Actividad finalizada por el equipo."
+Fin

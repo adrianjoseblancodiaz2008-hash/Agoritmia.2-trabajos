@@ -1,0 +1,23 @@
+Entero suma, numero
+
+Inicio
+    // 1. Inicializar la variable suma en 0
+    suma <- 0
+    
+    // 2 y 3. Solicitar y leer el primer número
+    Escriba "Ingrese un numero (presione 0 para finalizar): "
+    Lea numero
+    
+    // 4. Ciclo mientras el numero sea diferente de 0
+    Mientras numero <> 0 Haga
+        // Sumar el valor al acumulador
+        suma <- suma + numero
+        
+        // Solicitar y leer el siguiente valor para actualizar la condición
+        Escriba "Ingrese otro numero (0 para finalizar): "
+        Lea numero
+    Fin Mientras
+    
+    // 5. Mostrar el resultado final
+    Escriba "La suma total de los numeros ingresados es: ", suma
+Fin

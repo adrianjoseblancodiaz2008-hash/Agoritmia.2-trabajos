@@ -1,0 +1,20 @@
+ Entero n, contador, factorial
+
+Inicio
+    Escriba "Ingrese un número: "
+    Lea n
+    
+    Si n < 0 Entonces
+        Escriba "Error: No existe factorial de negativos."
+    Sino
+        factorial <- 1
+        contador <- 1
+        
+        Mientras contador <= n Haga
+            factorial <- factorial * contador
+            contador <- contador + 1
+        Fin Mientras
+        
+        Escriba "El factorial es: ", factorial
+    Fin Si
+Fin

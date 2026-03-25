@@ -1,0 +1,21 @@
+Entero n, i, a, b, c
+
+Inicio
+    Escriba "Ingrese la cantidad de números de la serie: "
+    Lea n
+    
+    a <- 0
+    b <- 1
+    
+    Escriba "Secuencia: "
+    
+    Para i <- 1 Hasta n Haga
+        Escriba a, " "
+        c <- a + b
+        a <- b
+        b <- c
+    Fin Para
+Fin
+         
+   
+        

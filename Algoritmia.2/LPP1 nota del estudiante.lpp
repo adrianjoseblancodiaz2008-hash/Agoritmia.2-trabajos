@@ -1,0 +1,44 @@
+// Declaración de variables
+Entero cantidad_notas, i
+Real nota, suma, promedio
+
+Inicio
+    Escriba "Ingrese la cantidad de notas a evaluar: "
+    Lea cantidad_notas
+    
+    suma <- 0
+    
+    // Ciclo para capturar cada nota (Investigación y Análisis)
+    Para i <- 1 Hasta cantidad_notas Haga
+        Escriba "Ingrese la nota ", i, ": "
+        Lea nota
+        suma <- suma + nota
+    Fin Para
+    
+    // Cálculo de la solución
+    promedio <- suma / cantidad_notas
+    
+    Escriba "El promedio final es: ", promedio
+    
+    // Toma de decisión (Resultado del problema)
+    Si promedio >= 3.0 Entonces
+        Escriba " - El estudiante APRUEBA."
+          Sino
+        Escriba " - El estudiante REPRUEBA."
+    Fin Si
+Fin
+
+    
+    // Cálculo de la solución
+    promedio <- suma / cantidad_notas
+    
+    Escriba "El promedio final es: ", promedio
+    
+    // Toma de decisión (Resultado del problema)
+    Si promedio >= 3.0 Entonces
+        Escriba " - El estudiante APRUEBA."
+    Sino
+        Escriba " - El estudiante REPRUEBA."
+    Fin Si
+Fin
+

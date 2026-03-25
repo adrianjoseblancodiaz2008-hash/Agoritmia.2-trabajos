@@ -1,0 +1,26 @@
+entero totalVentas, ventaIngresada
+
+Inicio
+    // 1. Inicializar el acumulador de la caja
+    totalVentas <- 0
+    
+    // 2 y 3. Fase de investigacion/entrada: Primer registro
+    Escriba "SISTEMA DE CAJA - TIENDA"
+    Escriba "Ingrese el valor de la venta (o 0 para cerrar caja): "
+    Lea ventaIngresada
+    
+    // 4. Analisis y Proceso: Ciclo de acumulacion
+    Mientras ventaIngresada <> 0 Haga
+        // Sumar la venta al total acumulado
+        totalVentas <- totalVentas + ventaIngresada
+        
+        // Solicitar el siguiente dato del problema
+        Escriba "Ingrese el valor de la siguiente venta: "
+        Lea ventaIngresada
+    Fin Mientras
+    
+    // 5. Resolucion: Mostrar el total recaudado
+    Llamar Nueva_Linea
+    Escriba "CIERRE DE CAJA EXITOSO"
+    Escriba "El total recaudado hoy es: $", totalVentas
+Fin

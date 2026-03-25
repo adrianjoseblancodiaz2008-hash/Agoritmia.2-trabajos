@@ -1,0 +1,46 @@
+// Variables para el problema de simulación
+Entero cantidad_total_equipos, equipos_prestados, i, estado_equipo, equipos_disponibles
+Real horas_prestamo, promedio_horas, suma_horas
+
+Inicio
+    Escriba "--- SISTEMA DE CONTROL DE BIBLIOTECA DE CÓMPUTO ---"
+    Escriba "Defina la cantidad total de equipos en el aula: "
+    Lea cantidad_total_equipos
+    
+    equipos_prestados <- 0
+    suma_horas <- 0
+    
+    // Ciclo para analizar cada equipo individualmente
+    Para i <- 1 Hasta cantidad_total_equipos Haga
+        Escriba "Estado del equipo número ", i, " (1: Disponible, 2: Prestado): "
+        Lea estado_equipo
+        
+        Si estado_equipo = 2 Entonces
+            equipos_prestados <- equipos_prestados + 1
+            Escriba "Ingrese las horas que lleva en uso: "
+            Lea horas_prestamo
+            suma_horas <- suma_horas + horas_prestamo
+        Fin Si
+    Fin Para
+      // Fase de Investigación y Resultados
+    equipos_disponibles <- cantidad_total_equipos - equipos_prestados
+    
+    Escriba "INFORME DE USO DEL AULA:"
+    Escriba "- Equipos actualmente en uso: ", equipos_prestados
+    Escriba "- Equipos libres para nuevos estudiantes: ", equipos_disponibles
+    
+    // Análisis de datos acumulados
+    Si equipos_prestados > 0 Entonces
+        promedio_horas <- suma_horas / equipos_prestados
+        Escriba "- Promedio de horas de uso por equipo: ", promedio_horas
+    Sino
+        Escriba "- No hay equipos en uso en este momento."
+    Fin Si
+
+    // Toma de decisiones (ABP)
+    Si equipos_disponibles < 2 Entonces
+        Escriba "ALERTA: Capacidad crítica. No se permiten más ingresos."
+    Sino
+        Escriba "ESTADO: Aula con disponibilidad normal."
+    Fin Si
+Fin

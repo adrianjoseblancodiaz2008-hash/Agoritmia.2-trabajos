@@ -1,0 +1,28 @@
+Entero valorCompra, descuento, totalPagar
+Caracter continuar
+
+Inicio
+    continuar <- 'S'
+    
+    Mientras (continuar = 'S') O (continuar = 's') haga
+        Escriba "Ingrese el valor de la compra: "
+        Lea valorCompra
+        
+        Si valorCompra > 1000 Entonces
+            descuento <- valorCompra * 0.05
+        Sino
+            descuento <- 0
+        Fin Si
+        
+        totalPagar <- valorCompra - descuento
+        
+        Escriba "Descuento aplicado: ", descuento
+        Escriba "Total a pagar: ", totalPagar
+        Llamar Nueva_Linea
+        
+        Escriba "¿Desea registrar otra compra? (S/N): "
+        Lea continuar
+    Fin Mientras
+    
+    Escriba "Proceso finalizado."
+in

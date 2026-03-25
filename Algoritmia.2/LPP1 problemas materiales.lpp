@@ -1,0 +1,30 @@
+// Declaración de variables para el problema de materiales
+Entero cantidad_equipos, i
+Real precio_unitario, total_presupuesto
+
+Inicio
+    Escriba "--- Sistema de Gestión de Equipos de Cómputo ---"
+    Escriba "Ingrese la cantidad de equipos a comprar: "
+    Lea cantidad_equipos
+    
+    total_presupuesto <- 0
+    
+    // Ciclo para procesar cada equipo (Análisis de costos)
+    Para i <- 1 Hasta cantidad_equipos Haga
+        Escriba "Ingrese el precio del equipo número ", i, ": "
+        Lea precio_unitario
+        
+        // Acumulador para hallar el costo total
+        total_presupuesto <- total_presupuesto + precio_unitario
+    Fin Para
+    
+    // Entrega de resultados de la investigación
+    Escriba "El presupuesto total para los materiales es: ", total_presupuesto
+    
+    // Condicional de viabilidad (ABP: Toma de decisiones)
+    Si total_presupuesto > 5000000 Entonces
+        Escriba " - Alerta: El presupuesto excede el límite permitido."
+    Sino
+        Escriba " - Presupuesto aprobado para la compra."
+    Fin Si
+Fin
